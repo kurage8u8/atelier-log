@@ -1,0 +1,16 @@
+{
+  "name": "Atelier Log",
+  "short_name": "AtelierLog",
+  "description": "ハンドメイド作家のための売上管理アプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
